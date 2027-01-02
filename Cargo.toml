@@ -1,0 +1,8 @@
+[workspace]
+resolver = "3"
+members = ["turnet_app", "turnet"]
+
+[workspace.package]
+repository = "https://github.com/Umukka/Turnet"
+license = "MIT"
+edition = "2024"
