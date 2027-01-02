@@ -10,7 +10,7 @@ categories = ["science", "command-line-utilities"]
 readme = "README.md"
 
 [dependencies]
-turnet = { path = "../turnet", default-features = false, features = ["training", "embedded"] }
+turnet = { version = "0.1.0", path = "../turnet", default-features = false, features = ["training", "embedded"] }
 gpui = { version = "0.3", default-features = false }
 gpui_platform = { version = "0.3", default-features = false }
 ron = "0.12.3"
